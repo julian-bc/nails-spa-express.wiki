@@ -104,7 +104,7 @@ export default mongoose.model("Todo", todoSchema);
 ```
 
 ## Controlador
-Son los encargados de exponer la API REST a un endpoints específicos mediante la implementación de las routes posteriormente planteadas.
+Son los encargados de exponer la API REST a unos endpoints en específico mediante la implementación de las routes posteriormente planteadas.
 
 ``` todo.controller.js
 import Todo from "../models/todo.model.js";
